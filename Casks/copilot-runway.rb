@@ -1,7 +1,7 @@
 cask "copilot-runway" do
-  version "1.7.1"
+  version "1.7.2"
   # CI replaces version and sha256 when it copies this file into the tap.
-  sha256 "b3e0c2e41e39ab13f3d237387bb6f49daf1f001345819afdc8008122549bc12b"
+  sha256 "fa6eb0313d81c11be4bff21826c9b3c7b4471d04439a0b165850ebd16a0f6f0a"
 
   url "https://github.com/wilsonfaustino/copilot-runway/releases/download/v#{version}/CopilotRunway-#{version}.zip"
   name "Copilot Runway"
