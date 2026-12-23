@@ -1,7 +1,7 @@
 cask "tower-menubar" do
-  version "1.1.0"
+  version "1.2.0"
   # CI replaces version and sha256 when it copies this file into the tap.
-  sha256 "3e6406b8cfd3e7097f2f3f6898aba528e8e72933a0eb89ef02d5becc3786d6dc"
+  sha256 "3550dd4ed0377543a24329a190aec74a83845fad767aceefd31eb9d318553891"
 
   url "https://github.com/wilsonfaustino/tower/releases/download/v#{version}/Tower-#{version}.zip"
   name "Tower"
